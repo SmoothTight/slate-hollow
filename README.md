@@ -1,7 +1,7 @@
 # Prompt image to Three.js module
 
-Drafts for each prompt image come through the competition witness. They are rendered, set against the image,
-and the closest are rewritten round by round until one module is returned within the per-prompt limits.
+Each prompt image starts with differently focused drafts from the competition witness. Renders are compared with the
+image, long thin objects keep the slant shown, and rewrites follow a photo-matching checklist within the budget.
 
 Entry point: `main.py` -> `async generate(image, seed, witness) -> str | None`. The plan is in `miner404/versions.py`.
 
